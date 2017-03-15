@@ -17,9 +17,10 @@
 * 선택 컬럼 마지막으로 이동
 ```python
 cols = data.columns.tolist()
-# if want to move to end for Nth col (N start at 0)
+# if you want to move that to the end for Nth col (N start at 0)
 cols = cols[:n] + cols[n+1:] + cols[n:n+1]
 reorder_column_data = data[cols]
+print(reorder_column_data)
 ```
 
 > <http://stackoverflow.com/questions/13148429/how-to-change-the-order-of-dataframe-columns>
