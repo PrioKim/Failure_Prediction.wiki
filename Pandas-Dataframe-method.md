@@ -14,13 +14,20 @@
 > <http://pandas.pydata.org/pandas-docs/stable/generated/pandas.Series.drop.html#pandas.Series.drop>
 > <http://chrisalbon.com/python/pandas_dropping_column_and_rows.html>
 
-* 선택 컬럼 마지막으로 이동
+* 선택 컬럼 마지막으로 이동, 선택 컬럼을 Y 데이터 프레임으로 분리
 
 ```python
 cols = data.columns.tolist()
 # if you want to move that to the end for Nth col (N start at 0)
 cols = cols[:n] + cols[n+1:] + cols[n:n+1]
 reorder_column_data = data[cols]
+```
+
+```python
+cols = data.columns.tolist()
+# if you select Nth col for seperate to Y dataframe
+Xdata = data[cols[:N] + cols[N+1:]]
+Ydata = data[cols[N:N+1]]
 ```
 
 > <http://stackoverflow.com/questions/13148429/how-to-change-the-order-of-dataframe-columns>
