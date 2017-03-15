@@ -15,7 +15,7 @@
 > <http://chrisalbon.com/python/pandas_dropping_column_and_rows.html>
 
 * 선택 컬럼 마지막으로 이동
-```Python
+```python
 cols = data.columns.tolist()
 # if want to move to end for Nth col (N start at 0)
 cols = cols[:n] + cols[n+1:] + cols[n:n+1]
