@@ -26,4 +26,6 @@ reorder_column_data = data[cols]
 > <http://stackoverflow.com/questions/13148429/how-to-change-the-order-of-dataframe-columns>
 
 
-* transpose
+* transpose : 전치
+
+> <http://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.transpose.html>
